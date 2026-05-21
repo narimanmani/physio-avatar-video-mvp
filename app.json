@@ -1,0 +1,23 @@
+{
+  "name": "Physio Avatar Video MVP",
+  "description": "Next.js prototype for JSON-controlled 3D physiotherapy avatar exercise demos.",
+  "repository": "https://github.com/nariman-th/physio-avatar-video-mvp",
+  "keywords": ["nextjs", "react", "threejs", "physiotherapy", "avatar"],
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "env": {
+    "NODE_ENV": {
+      "description": "Run the Next.js app in production mode.",
+      "value": "production"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}

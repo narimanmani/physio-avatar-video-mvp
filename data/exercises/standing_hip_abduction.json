@@ -1,0 +1,82 @@
+{
+  "exerciseId": "standing_hip_abduction",
+  "title": "Standing Hip Abduction",
+  "description": "A standing hip exercise that moves one leg out to the side while keeping the trunk steady.",
+  "bodyPart": "Hip",
+  "startingPosition": "Standing tall with light hand support and feet facing forward.",
+  "difficulty": "beginner",
+  "equipment": ["stable support"],
+  "safetyNotes": [
+    {
+      "id": "pelvis-level",
+      "text": "Keep the pelvis level and avoid leaning the trunk away from the moving leg.",
+      "level": "general"
+    },
+    {
+      "id": "toes-forward",
+      "text": "Keep the toes facing forward and move through a small comfortable range.",
+      "level": "caution"
+    }
+  ],
+  "stopConditions": [
+    "Stop if pain increases, dizziness occurs, numbness appears, or balance becomes unstable.",
+    "Stop if hip or back pain increases as the leg moves outward.",
+    "Stop if you need to lean heavily on the support to complete the movement."
+  ],
+  "reps": 8,
+  "tempo": {
+    "secondsPerRep": 5,
+    "holdSeconds": 1,
+    "restBetweenRepsSeconds": 0.5,
+    "speedMultiplier": 1,
+    "cadence": "Move out for 2 seconds, hold for 1 second, return for 2 seconds."
+  },
+  "cameraViews": ["front", "side"],
+  "voiceoverText": "Stand tall with light support. Move the right leg out to the side, hold, then return without leaning.",
+  "motionFrames": [
+    {
+      "timeSeconds": 0,
+      "phase": "Start standing",
+      "cue": "Stand tall with weight steady through the left leg.",
+      "jointRotations": {
+        "rightUpperLeg": { "z": 0 },
+        "rightLowerLeg": { "z": 0 },
+        "rightFoot": { "z": 0 },
+        "spine": { "z": 0 }
+      }
+    },
+    {
+      "timeSeconds": 2,
+      "phase": "Move out",
+      "cue": "Move the right leg out to the side.",
+      "jointRotations": {
+        "rightUpperLeg": { "z": -36 },
+        "rightLowerLeg": { "z": 0 },
+        "rightFoot": { "z": 0 },
+        "spine": { "z": 0 }
+      }
+    },
+    {
+      "timeSeconds": 3,
+      "phase": "Hold",
+      "cue": "Hold without leaning.",
+      "jointRotations": {
+        "rightUpperLeg": { "z": -42 },
+        "rightLowerLeg": { "z": 0 },
+        "rightFoot": { "z": 0 },
+        "spine": { "z": 0 }
+      }
+    },
+    {
+      "timeSeconds": 5,
+      "phase": "Return",
+      "cue": "Return the foot under the hip with control.",
+      "jointRotations": {
+        "rightUpperLeg": { "z": 0 },
+        "rightLowerLeg": { "z": 0 },
+        "rightFoot": { "z": 0 },
+        "spine": { "z": 0 }
+      }
+    }
+  ]
+}

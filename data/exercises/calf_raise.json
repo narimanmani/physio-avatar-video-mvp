@@ -1,0 +1,82 @@
+{
+  "exerciseId": "calf_raise",
+  "title": "Calf Raise",
+  "description": "A standing lower-leg strengthening exercise that rises onto the balls of the feet and lowers slowly.",
+  "bodyPart": "Calf and ankle",
+  "startingPosition": "Standing tall near a stable support with feet hip-width apart.",
+  "difficulty": "beginner",
+  "equipment": ["stable support"],
+  "safetyNotes": [
+    {
+      "id": "support",
+      "text": "Use a counter, rail, or chair for light fingertip support if balance is uncertain.",
+      "level": "general"
+    },
+    {
+      "id": "controlled-lower",
+      "text": "Lower the heels slowly rather than dropping quickly.",
+      "level": "caution"
+    }
+  ],
+  "stopConditions": [
+    "Stop if pain increases, dizziness occurs, numbness appears, or balance becomes unstable.",
+    "Stop if the ankle rolls, the calf cramps sharply, or balance cannot be maintained.",
+    "Stop if pressure in the foot or toes feels unusual."
+  ],
+  "reps": 10,
+  "tempo": {
+    "secondsPerRep": 4,
+    "holdSeconds": 1,
+    "restBetweenRepsSeconds": 0.5,
+    "speedMultiplier": 1,
+    "cadence": "Rise for 1 second, hold for 1 second, lower for 2 seconds."
+  },
+  "cameraViews": ["side", "front"],
+  "voiceoverText": "Stand tall with light support. Rise onto the balls of the feet, pause, then lower the heels slowly.",
+  "motionFrames": [
+    {
+      "timeSeconds": 0,
+      "phase": "Feet flat",
+      "cue": "Stand tall with both heels on the floor.",
+      "rootPosition": { "y": 0 },
+      "jointRotations": {
+        "rightFoot": { "x": 0 },
+        "leftFoot": { "x": 0 },
+        "spine": { "x": 0 }
+      }
+    },
+    {
+      "timeSeconds": 1,
+      "phase": "Rise",
+      "cue": "Lift both heels evenly.",
+      "rootPosition": { "y": 0.13 },
+      "jointRotations": {
+        "rightFoot": { "x": -18 },
+        "leftFoot": { "x": -18 },
+        "spine": { "x": 0 }
+      }
+    },
+    {
+      "timeSeconds": 2,
+      "phase": "Hold",
+      "cue": "Pause tall at the top.",
+      "rootPosition": { "y": 0.15 },
+      "jointRotations": {
+        "rightFoot": { "x": -20 },
+        "leftFoot": { "x": -20 },
+        "spine": { "x": 0 }
+      }
+    },
+    {
+      "timeSeconds": 4,
+      "phase": "Lower",
+      "cue": "Lower the heels slowly.",
+      "rootPosition": { "y": 0 },
+      "jointRotations": {
+        "rightFoot": { "x": 0 },
+        "leftFoot": { "x": 0 },
+        "spine": { "x": 0 }
+      }
+    }
+  ]
+}

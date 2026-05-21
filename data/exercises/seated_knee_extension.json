@@ -1,0 +1,78 @@
+{
+  "exerciseId": "seated_knee_extension",
+  "title": "Seated Knee Extension",
+  "description": "A seated quadriceps exercise that practices slowly straightening the knee and returning with control.",
+  "bodyPart": "Knee",
+  "startingPosition": "Seated upright with both feet supported and hands resting on the chair or thighs.",
+  "difficulty": "beginner",
+  "equipment": ["chair"],
+  "safetyNotes": [
+    {
+      "id": "sit-tall",
+      "text": "Keep the spine tall and avoid leaning backward as the knee straightens.",
+      "level": "general"
+    },
+    {
+      "id": "no-locking",
+      "text": "Straighten only as far as comfortable and avoid forcefully locking the knee.",
+      "level": "caution"
+    }
+  ],
+  "stopConditions": [
+    "Stop if pain increases, dizziness occurs, numbness appears, or balance becomes unstable.",
+    "Stop if knee pain becomes sharp or the thigh cramps.",
+    "Stop if the foot tingles or the leg feels suddenly weak."
+  ],
+  "reps": 8,
+  "tempo": {
+    "secondsPerRep": 5,
+    "holdSeconds": 1,
+    "restBetweenRepsSeconds": 0.5,
+    "speedMultiplier": 1,
+    "cadence": "Extend for 2 seconds, hold for 1 second, return for 2 seconds."
+  },
+  "cameraViews": ["side", "front"],
+  "voiceoverText": "Sit tall. Slowly straighten the right knee, hold briefly, then lower the foot with control.",
+  "motionFrames": [
+    {
+      "timeSeconds": 0,
+      "phase": "Start bent",
+      "cue": "Sit tall with the right knee bent.",
+      "jointRotations": {
+        "rightUpperLeg": { "x": -90 },
+        "rightLowerLeg": { "x": 90 },
+        "rightFoot": { "x": 8 }
+      }
+    },
+    {
+      "timeSeconds": 2,
+      "phase": "Extend",
+      "cue": "Straighten the right knee slowly.",
+      "jointRotations": {
+        "rightUpperLeg": { "x": -90 },
+        "rightLowerLeg": { "x": 12 },
+        "rightFoot": { "x": -4 }
+      }
+    },
+    {
+      "timeSeconds": 3,
+      "phase": "Hold",
+      "cue": "Hold the knee comfortably straight.",
+      "jointRotations": {
+        "rightUpperLeg": { "x": -90 },
+        "rightLowerLeg": { "x": 0 },
+        "rightFoot": { "x": -4 }
+      }
+    },
+    {
+      "timeSeconds": 5,
+      "phase": "Return",
+      "cue": "Lower the foot back to the start position.",
+      "jointRotations": {
+        "rightUpperLeg": { "x": -90 },
+        "rightLowerLeg": { "x": 90 },
+        "rightFoot": { "x": 8 }
+      }
+    }
+  ]
+}

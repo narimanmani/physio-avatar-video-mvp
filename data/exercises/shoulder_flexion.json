@@ -1,0 +1,82 @@
+{
+  "exerciseId": "shoulder_flexion",
+  "title": "Shoulder Flexion",
+  "description": "A controlled shoulder mobility drill that lifts both arms forward to shoulder height and lowers them slowly.",
+  "bodyPart": "Shoulder",
+  "startingPosition": "Standing tall with feet hip-width apart and arms resting by the sides.",
+  "difficulty": "beginner",
+  "equipment": [],
+  "safetyNotes": [
+    {
+      "id": "rib-control",
+      "text": "Keep the ribs relaxed and avoid arching the lower back as the arms lift.",
+      "level": "general"
+    },
+    {
+      "id": "comfortable-range",
+      "text": "Lift only through a comfortable, smooth range without shrugging the shoulders.",
+      "level": "caution"
+    }
+  ],
+  "stopConditions": [
+    "Stop if pain increases, dizziness occurs, numbness appears, or balance becomes unstable.",
+    "Stop if shoulder pain pinches or travels down the arm.",
+    "Stop if the neck tightens significantly or the arm feels heavy."
+  ],
+  "reps": 8,
+  "tempo": {
+    "secondsPerRep": 6,
+    "holdSeconds": 1,
+    "restBetweenRepsSeconds": 0.5,
+    "speedMultiplier": 1,
+    "cadence": "Lift for 2 seconds, hold for 1 second, lower for 3 seconds."
+  },
+  "cameraViews": ["side", "front"],
+  "voiceoverText": "Stand tall. Raise both arms forward to shoulder height without shrugging, pause, then lower with control.",
+  "motionFrames": [
+    {
+      "timeSeconds": 0,
+      "phase": "Arms at sides",
+      "cue": "Relax the shoulders and stand tall.",
+      "jointRotations": {
+        "rightUpperArm": { "x": 0, "z": 0 },
+        "rightLowerArm": { "x": 0 },
+        "leftUpperArm": { "x": 0, "z": 0 },
+        "leftLowerArm": { "x": 0 }
+      }
+    },
+    {
+      "timeSeconds": 2,
+      "phase": "Lift",
+      "cue": "Raise both arms forward.",
+      "jointRotations": {
+        "rightUpperArm": { "x": -82, "z": 0 },
+        "rightLowerArm": { "x": 0 },
+        "leftUpperArm": { "x": -82, "z": 0 },
+        "leftLowerArm": { "x": 0 }
+      }
+    },
+    {
+      "timeSeconds": 3,
+      "phase": "Hold",
+      "cue": "Pause at shoulder height.",
+      "jointRotations": {
+        "rightUpperArm": { "x": -92, "z": 0 },
+        "rightLowerArm": { "x": 0 },
+        "leftUpperArm": { "x": -92, "z": 0 },
+        "leftLowerArm": { "x": 0 }
+      }
+    },
+    {
+      "timeSeconds": 6,
+      "phase": "Lower",
+      "cue": "Lower the arms slowly.",
+      "jointRotations": {
+        "rightUpperArm": { "x": 0, "z": 0 },
+        "rightLowerArm": { "x": 0 },
+        "leftUpperArm": { "x": 0, "z": 0 },
+        "leftLowerArm": { "x": 0 }
+      }
+    }
+  ]
+}

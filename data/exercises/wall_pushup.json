@@ -1,0 +1,90 @@
+{
+  "exerciseId": "wall_pushup",
+  "title": "Wall Push-Up",
+  "description": "A supported upper-body exercise that practices bending and straightening the elbows while standing at a wall.",
+  "bodyPart": "Chest and shoulder",
+  "startingPosition": "Standing facing a wall with hands at chest height and feet stepped back slightly.",
+  "difficulty": "beginner",
+  "equipment": ["wall"],
+  "safetyNotes": [
+    {
+      "id": "straight-line",
+      "text": "Keep the body in a straight line from head to heels and move as one unit.",
+      "level": "general"
+    },
+    {
+      "id": "wrist-comfort",
+      "text": "Keep wrists comfortable; step closer to the wall if the shoulders or wrists feel strained.",
+      "level": "caution"
+    }
+  ],
+  "stopConditions": [
+    "Stop if pain increases, dizziness occurs, numbness appears, or balance becomes unstable.",
+    "Stop if wrist, shoulder, or chest pain becomes sharp.",
+    "Stop if breathing becomes strained or you cannot keep steady footing."
+  ],
+  "reps": 10,
+  "tempo": {
+    "secondsPerRep": 5,
+    "holdSeconds": 0.5,
+    "restBetweenRepsSeconds": 0.5,
+    "speedMultiplier": 1,
+    "cadence": "Lower for 2 seconds, pause briefly, press away for 2 seconds."
+  },
+  "cameraViews": ["side", "front"],
+  "voiceoverText": "Place both hands on the wall. Bend the elbows to bring the chest toward the wall, then press back with control.",
+  "motionFrames": [
+    {
+      "timeSeconds": 0,
+      "phase": "Start tall",
+      "cue": "Hands on wall, elbows straight but relaxed.",
+      "rootPosition": { "z": -0.08 },
+      "jointRotations": {
+        "spine": { "x": -4 },
+        "rightUpperArm": { "x": -90, "z": -4 },
+        "rightLowerArm": { "x": 0 },
+        "leftUpperArm": { "x": -90, "z": 4 },
+        "leftLowerArm": { "x": 0 }
+      }
+    },
+    {
+      "timeSeconds": 2,
+      "phase": "Lower",
+      "cue": "Bend the elbows and keep the body long.",
+      "rootPosition": { "z": 0.16 },
+      "jointRotations": {
+        "spine": { "x": -10 },
+        "rightUpperArm": { "x": -78, "z": -14 },
+        "rightLowerArm": { "x": 66 },
+        "leftUpperArm": { "x": -78, "z": 14 },
+        "leftLowerArm": { "x": 66 }
+      }
+    },
+    {
+      "timeSeconds": 2.5,
+      "phase": "Pause",
+      "cue": "Pause close to the wall.",
+      "rootPosition": { "z": 0.16 },
+      "jointRotations": {
+        "spine": { "x": -10 },
+        "rightUpperArm": { "x": -78, "z": -14 },
+        "rightLowerArm": { "x": 66 },
+        "leftUpperArm": { "x": -78, "z": 14 },
+        "leftLowerArm": { "x": 66 }
+      }
+    },
+    {
+      "timeSeconds": 5,
+      "phase": "Press",
+      "cue": "Press the wall away and return to tall.",
+      "rootPosition": { "z": -0.08 },
+      "jointRotations": {
+        "spine": { "x": -4 },
+        "rightUpperArm": { "x": -90, "z": -4 },
+        "rightLowerArm": { "x": 0 },
+        "leftUpperArm": { "x": -90, "z": 4 },
+        "leftLowerArm": { "x": 0 }
+      }
+    }
+  ]
+}
